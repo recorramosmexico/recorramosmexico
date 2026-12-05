@@ -193,6 +193,12 @@ export default function Nosotros() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
               {
+                name: 'ToursRed',
+                logo: '/images/partners/toursred.jpg',
+                href: 'https://www.toursred.com.mx/agencies/recorramosmexico',
+                description: 'Market Place Tours',
+              },
+              {
                 name: 'MegaTravel',
                 logo: '/images/partners/mega-travel.jpg',
                 href: 'https://viaje.ly/recorramos-mexico',
@@ -213,7 +219,7 @@ export default function Nosotros() {
               {
                 name: 'ToursRed',
                 logo: '/images/partners/toursred.jpg',
-                href: null,
+                href: 'https://www.toursred.com.mx/agencies/recorramosmexico',
                 description: 'Market Place Tours',
               },
             ].map((partner) => {
